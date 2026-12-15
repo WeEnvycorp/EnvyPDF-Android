@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EnvyPDF brand colors (override Fossify Commons library defaults).
+         Commons chain: default_primary_color -> @color/color_primary -> md_green_900.
+         Defining color_primary in the app replaces the library green with Envy blue
+         for fresh installs (search bar, FAB, buttons, links, empty-state icon, splash). -->
+    <color name="color_primary">#1565C0</color>
+    <color name="color_primary_dark">#0D47A1</color>
+</resources>
