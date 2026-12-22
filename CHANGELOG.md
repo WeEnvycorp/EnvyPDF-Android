@@ -5,6 +5,14 @@ All notable changes to EnvyPDF for Android are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-22
+
+### Changed
+
+- EnvyPDF for Android is now free software under the GNU General Public
+  License v3.0 (GPL-3.0-only).
+- Updated the About screen license text and project documentation.
+
 ## [1.0.0] - 2026-12-22
 
 ### Added

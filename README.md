@@ -47,11 +47,16 @@ $env:JAVA_HOME = 'C:\Program Files\Android\Android Studio\jbr'
 
 ## License
 
-**In plain words:** EnvyPDF for Android is proprietary software owned by
-Envy Corp. All rights reserved. It is not open source. You may use the app,
-but you may not copy, reuse, or republish its code or assets without
-written permission from Envy Corp.
+EnvyPDF for Android is free software: you can redistribute it and/or modify
+it under the terms of the **GNU General Public License, version 3**
+(GPL-3.0-only), as published by the Free Software Foundation. The full
+license text is in `LICENSE`.
+
+**In plain words:** anyone may use, study, share and modify EnvyPDF. If you
+distribute the app or a modified version, you must do so under GPL-3.0 as
+well, keep the copyright and license notices, and make the complete
+corresponding source code available to your recipients. There is no warranty.
 
 A few third-party helpers handle PDF and document reading; those remain
 under their own permissive licenses (see `NOTICE.md` and the in-app
-About screen). Full terms: `LICENSE`.
+About screen).

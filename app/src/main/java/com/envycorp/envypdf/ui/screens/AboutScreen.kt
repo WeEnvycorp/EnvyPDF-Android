@@ -185,7 +185,7 @@ internal fun AboutScreen(
             )
 
             Text(
-                text = "© 2026 Envy Corp. All rights reserved.",
+                text = "© 2026 Envy Corp. Free software under GNU GPL v3.0.",
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top = 8.dp, bottom = 24.dp),
@@ -224,4 +224,4 @@ private const val COMPONENT_LICENSES = """EnvyPDF for Android uses these open-so
 • CommonMark — BSD-2-Clause (Markdown reading)
 • Jetpack Compose, AndroidX, Kotlin — Apache-2.0
 
-Each component remains under its own license. EnvyPDF itself is © 2026 Envy Corp. All rights reserved."""
+Each component remains under its own license. EnvyPDF itself is free software under GNU GPL v3.0 - source code at github.com/WeEnvycorp/EnvyPDF-Android"""

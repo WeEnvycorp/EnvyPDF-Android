@@ -4,9 +4,10 @@
 Made with love in Gangarampur. Made and designed by **P SARKAR**.
 Official website: https://envypdf.pages.dev
 
-EnvyPDF for Android is an independent Envy Corp application. Its source code
-is proprietary to Envy Corp; see `LICENSE`. Third-party components used by the
-app keep their own copyrights and licenses, listed below.
+EnvyPDF for Android is an independent Envy Corp application and free
+software under the GNU General Public License v3.0 (GPL-3.0-only); see
+`LICENSE`. Third-party components used by the app keep their own copyrights
+and licenses, listed below.
 
 ## Third-party components
 
