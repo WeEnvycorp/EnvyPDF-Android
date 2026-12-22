@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EnvyPDF brand colours. -->
+    <color name="color_primary">#1565C0</color>
+    <color name="color_primary_dark">#0D47A1</color>
+    <color name="color_accent">#1565C0</color>
+    <color name="default_primary_color">@color/color_primary</color>
+    <color name="envy_light_background">#FFFFFFFF</color>
+    <color name="envy_light_text">#FF14181D</color>
+
+    <array name="envy_primary_colors">
+        <item>#FF1565C0</item>
+        <item>#FF1976D2</item>
+        <item>#FF0D47A1</item>
+        <item>#FF2E7D32</item>
+        <item>#FFEF6C00</item>
+        <item>#FFC62828</item>
+        <item>#FF6A1B9A</item>
+        <item>#FF00897B</item>
+        <item>#FF546E7A</item>
+    </array>
+</resources>

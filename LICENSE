@@ -1,0 +1,24 @@
+EnvyPDF for Android - Proprietary Software License
+
+Copyright (c) 2026 Envy Corp. All rights reserved.
+
+This software and its source code, object code, resources, artwork, and
+documentation (the "Software") are the proprietary property of Envy Corp.
+
+No part of the Software may be copied, modified, merged, published,
+distributed, sublicensed, sold, or otherwise used outside of Envy Corp
+without the prior written permission of Envy Corp, except as expressly
+permitted by the licenses of the third-party components listed in
+NOTICE.md.
+
+Third-party components remain the property of their respective owners and
+are governed by their own licenses. See NOTICE.md and the license files
+accompanying those components (for example mammoth-android/LICENSE).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL ENVY
+CORP OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
